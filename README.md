@@ -1,3 +1,7 @@
+## v0.4.6
+
+- Hide the entire room code banner for police participants. Host sharing controls and lobby rejoin behavior remain unchanged.
+
 ## v0.4.5
 ルーム作成者だけに共有案内と招待URLコピーを表示。参加者にはルームコードとコードコピーを維持。
 
