@@ -25,3 +25,8 @@ Firebase接続による実機テストは未実施。公開ルームの読み取
 
 ## v0.4.4
 リプレイの初期位置を初期配置に変更。スライダーの両端を調整し、実際の行動履歴に沿ったラウンド目盛りを追加。
+
+## v0.4.7
+- Both teams can copy room codes and invitation URLs.
+- New rooms use four-digit numeric codes; existing alphanumeric codes remain accepted.
+- Room creation retries on code collisions.
